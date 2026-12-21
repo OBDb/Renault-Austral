@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Renault_Austral"
+
+generations:
+  - name: "First Generation"
+    start_year: 2023
+    end_year: 2026
+    description: "A compact crossover on the CMF-CD platform that replaced the Kadjar, with 1.2 and 1.3 turbo petrol mild hybrids and the E-Tech full hybrid. The seven-seat Espace shares it."
